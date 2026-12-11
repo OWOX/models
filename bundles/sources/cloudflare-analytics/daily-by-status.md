@@ -6,16 +6,20 @@ description: |
 tags: ["owox", "connector", "cloudflare-analytics"]
 type: "OWOX Data Mart"
 sources:
+  - id: "owox-connector"
+    resource: "https://github.com/OWOX/owox-community-connectors/blob/861ac00e1e2294b33d25fa189d593b60670a658c/connectors/cloudflare-analytics/manifest.json"
+    title: "OWOX community connector Cloudflare Analytics — Daily by Status node (`daily_by_status`)"
+    last_modified: 2026-12-10
   - id: "vendor-reference"
     resource: "https://developers.cloudflare.com/analytics/graphql-api/"
-    title: "Cloudflare GraphQL Analytics API reference — Daily by Status"
+    title: "Cloudflare API reference — Daily by Status"
 ---
 
 ## Connector endpoint
 
 - **Endpoint:** Cloudflare Analytics · `daily_by_status`
 - **Default destination table:** `cloudflare_daily_by_status`
-- **Manifest version:** 1.0
+- **Connector version:** 1.0.0 — [`connectors/cloudflare-analytics/manifest.json`](https://github.com/OWOX/owox-community-connectors/blob/861ac00e1e2294b33d25fa189d593b60670a658c/connectors/cloudflare-analytics/manifest.json) at commit [`861ac00e1`](https://github.com/OWOX/owox-community-connectors/commit/861ac00e1e2294b33d25fa189d593b60670a658c), last changed 2026-12-10
 - **Unique keys:** `date`, `status`
 - **Time series:** yes, one row per key per `date`
 

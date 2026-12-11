@@ -11,16 +11,20 @@ description: |
 tags: ["owox", "connector", "cloudflare-analytics"]
 type: "OWOX Data Mart"
 sources:
+  - id: "owox-connector"
+    resource: "https://github.com/OWOX/owox-community-connectors/blob/861ac00e1e2294b33d25fa189d593b60670a658c/connectors/cloudflare-analytics/manifest.json"
+    title: "OWOX community connector Cloudflare Analytics — Bot Requests by Page node (`bot_requests`)"
+    last_modified: 2026-12-10
   - id: "vendor-reference"
     resource: "https://developers.cloudflare.com/analytics/graphql-api/"
-    title: "Cloudflare GraphQL Analytics API reference — Bot Requests by Page"
+    title: "Cloudflare API reference — Bot Requests by Page"
 ---
 
 ## Connector endpoint
 
 - **Endpoint:** Cloudflare Analytics · `bot_requests`
 - **Default destination table:** `cloudflare_bot_requests`
-- **Manifest version:** 1.0
+- **Connector version:** 1.0.0 — [`connectors/cloudflare-analytics/manifest.json`](https://github.com/OWOX/owox-community-connectors/blob/861ac00e1e2294b33d25fa189d593b60670a658c/connectors/cloudflare-analytics/manifest.json) at commit [`861ac00e1`](https://github.com/OWOX/owox-community-connectors/commit/861ac00e1e2294b33d25fa189d593b60670a658c), last changed 2026-12-10
 - **Unique keys:** `row_key`
 - **Time series:** yes, one row per key per `date`
 
@@ -29,17 +33,17 @@ sources:
 | Column | Type | Alias | Description |
 |--------|------|-------|-------------|
 | `date` | DATE | Date | UTC day the row counts. FK to [Daily by Status](./daily-by-status.md) |
-| `host` | STRING | Host | Host the bot requests were sent to: the connector's Host parameter, one host per load. |
 | `hour` | DATETIME | Hour | Start of the UTC hour. FK to [Hourly Traffic](./hourly-traffic.md) |
+| `host` | STRING | Host | Host the bot requests were sent to: the connector's Host parameter, one host per load. |
 | `path` | STRING | Path | Request path without the query string. |
 | `method` | STRING | Method | HTTP method of the request, e.g. GET or HEAD. |
 | `status` | INTEGER | Status | HTTP status Cloudflare returned. FK to [Daily by Status](./daily-by-status.md) |
-| `row_key` | STRING | Row Key | PK. Hour\|host\|method\|path\|status\|content type\|verified category\|user agent. Unique per row. A re-run of a loaded day overwrites only the keys that come back, so delete the day's rows before reloading it. |
-| `requests` | INTEGER | Requests | Requests. An estimate when sample_interval > 1. |
-| `user_agent` | STRING | User Agent | User agent string the bot sent; the bot's claimed name, which only verified_bot_category confirms. |
 | `content_type` | STRING | Content Type | html, md, empty (redirects), js, css, gif… |
-| `sample_interval` | FLOAT | Sample Interval | Cloudflare adaptive sampling: 1 = every request counted; above 1, requests is scaled up from a sample. Delete a loaded day's rows before reloading it: rows of the first load whose keys do not come back stay, and the day is counted twice. |
+| `user_agent` | STRING | User Agent | User agent string the bot sent; the bot's claimed name, which only verified_bot_category confirms. |
 | `verified_bot_category` | STRING | Verified Bot Category | Cloudflare's verified-bot category, e.g. AI Crawler, AI Search, AI Assistant, Search Engine Crawler. Empty when Cloudflare did not verify the bot: spoofed, unknown, or not on Cloudflare's list. |
+| `requests` | INTEGER | Requests | Requests. An estimate when sample_interval > 1. |
+| `sample_interval` | FLOAT | Sample Interval | Cloudflare adaptive sampling: 1 = every request counted; above 1, requests is scaled up from a sample. Before a backfill of a loaded day older than about two weeks, delete its rows: Cloudflare samples it differently by then, and the day is counted twice. |
+| `row_key` | STRING | Row Key | PK. The hour, host, method, path, status, content type, verified category and user agent joined into one value; unique per row. |
 
 # Example Questions
 
