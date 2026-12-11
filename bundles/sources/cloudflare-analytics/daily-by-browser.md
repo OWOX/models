@@ -7,9 +7,9 @@ tags: ["owox", "connector", "cloudflare-analytics"]
 type: "OWOX Data Mart"
 sources:
   - id: "owox-connector"
-    resource: "https://github.com/OWOX/owox-community-connectors/blob/861ac00e1e2294b33d25fa189d593b60670a658c/connectors/cloudflare-analytics/manifest.json"
+    resource: "https://github.com/OWOX/owox-community-connectors/blob/4db32e6a521b9569dfa39b48ae8098b4fb49c7e7/connectors/cloudflare-analytics/manifest.json"
     title: "OWOX community connector Cloudflare Analytics — Daily by Browser node (`daily_by_browser`)"
-    last_modified: 2026-12-10
+    last_modified: 2026-12-11
   - id: "vendor-reference"
     resource: "https://developers.cloudflare.com/analytics/graphql-api/"
     title: "Cloudflare API reference — Daily by Browser"
@@ -19,7 +19,7 @@ sources:
 
 - **Endpoint:** Cloudflare Analytics · `daily_by_browser`
 - **Default destination table:** `cloudflare_daily_by_browser`
-- **Connector version:** 1.0.0 — [`connectors/cloudflare-analytics/manifest.json`](https://github.com/OWOX/owox-community-connectors/blob/861ac00e1e2294b33d25fa189d593b60670a658c/connectors/cloudflare-analytics/manifest.json) at commit [`861ac00e1`](https://github.com/OWOX/owox-community-connectors/commit/861ac00e1e2294b33d25fa189d593b60670a658c), last changed 2026-12-10
+- **Connector version:** 1.0.1 — [`connectors/cloudflare-analytics/manifest.json`](https://github.com/OWOX/owox-community-connectors/blob/4db32e6a521b9569dfa39b48ae8098b4fb49c7e7/connectors/cloudflare-analytics/manifest.json) at commit [`4db32e6a5`](https://github.com/OWOX/owox-community-connectors/commit/4db32e6a521b9569dfa39b48ae8098b4fb49c7e7), last changed 2026-12-11
 - **Unique keys:** `date`, `browser_family`
 - **Time series:** yes, one row per key per `date`
 
