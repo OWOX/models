@@ -11,19 +11,31 @@ description: |
   and weeks that leave Bing's window stay in the tables. `date` is the parsed UTC day; `date_raw` keeps Bing's `/Date(epoch ms)/` string
   and is part of every primary key, so the weekly tables join on it. Copilot citations (Bing's AI Performance report) are not in the API.
 
-  Definitions follow the connector manifest Bing Webmaster Tools v1.0 on the Bing Webmaster JSON API.
+  The API is the Bing Webmaster JSON API.
+
+  The connector is published in OWOX/owox-community-connectors. Install it from there, or take it as the base for your own connector:
+  https://github.com/OWOX/owox-community-connectors/tree/main/connectors/bing-webmaster-tools
+
+  Definitions below follow its version 1.0.0 at commit 861ac00e1.
 tags: ["owox", "index", "connector", "bing-webmaster-tools"]
 type: "index"
+sources:
+  - id: "owox-connector"
+    resource: "https://github.com/OWOX/owox-community-connectors/tree/861ac00e1e2294b33d25fa189d593b60670a658c/connectors/bing-webmaster-tools"
+    title: "OWOX community connectors — Bing Webmaster Tools connector"
+    last_modified: 2026-12-10
 ---
 
 <!-- OWOX:GENERATED:START — regenerated on export, do not edit inside this block -->
 
-| Data Mart | Fields | Description |
-|-----------|--------|-------------|
-| [Page Query Stats](./page-query-stats.md) | 8 | The queries of each top page by week, from GetPageQueryStats: impressions, clicks and average positions per page and query. |
-| [Page Stats](./page-stats.md) | 7 | Bing's top pages of the site by week, from GetPageStats: impressions, clicks and average positions per page URL. |
-| [Query Stats](./query-stats.md) | 7 | Bing's top search queries for the site by week, from GetQueryStats: impressions, clicks and average positions. |
-| [Site Daily](./site-daily.md) | 4 | Daily clicks and impressions of the whole site in Bing, across every Bing vertical, from GetRankAndTrafficStats. |
+**Authors:** [Ruslan Obolonsky](https://github.com/obolonsky-owox)
+
+| Data Mart | Fields | Last updated | Description |
+|-----------|--------|--------------|-------------|
+| [Page Query Stats](./page-query-stats.md) | 8 | 2026-12-10 | The queries of each top page by week, from GetPageQueryStats: impressions, clicks and average positions per page and query. |
+| [Page Stats](./page-stats.md) | 7 | 2026-12-10 | Bing's top pages of the site by week, from GetPageStats: impressions, clicks and average positions per page URL. |
+| [Query Stats](./query-stats.md) | 7 | 2026-12-10 | Bing's top search queries for the site by week, from GetQueryStats: impressions, clicks and average positions. |
+| [Site Daily](./site-daily.md) | 4 | 2026-12-10 | Daily clicks and impressions of the whole site in Bing, across every Bing vertical, from GetRankAndTrafficStats. |
 
 # Example Questions
 

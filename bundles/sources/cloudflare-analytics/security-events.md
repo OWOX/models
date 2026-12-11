@@ -7,16 +7,20 @@ description: |
 tags: ["owox", "connector", "cloudflare-analytics"]
 type: "OWOX Data Mart"
 sources:
+  - id: "owox-connector"
+    resource: "https://github.com/OWOX/owox-community-connectors/blob/861ac00e1e2294b33d25fa189d593b60670a658c/connectors/cloudflare-analytics/manifest.json"
+    title: "OWOX community connector Cloudflare Analytics — Security Events node (`security_events`)"
+    last_modified: 2026-12-10
   - id: "vendor-reference"
     resource: "https://developers.cloudflare.com/analytics/graphql-api/"
-    title: "Cloudflare GraphQL Analytics API reference — Security Events"
+    title: "Cloudflare API reference — Security Events"
 ---
 
 ## Connector endpoint
 
 - **Endpoint:** Cloudflare Analytics · `security_events`
 - **Default destination table:** `cloudflare_security_events`
-- **Manifest version:** 1.0
+- **Connector version:** 1.0.0 — [`connectors/cloudflare-analytics/manifest.json`](https://github.com/OWOX/owox-community-connectors/blob/861ac00e1e2294b33d25fa189d593b60670a658c/connectors/cloudflare-analytics/manifest.json) at commit [`861ac00e1`](https://github.com/OWOX/owox-community-connectors/commit/861ac00e1e2294b33d25fa189d593b60670a658c), last changed 2026-12-10
 - **Unique keys:** `ray_name`
 - **Time series:** yes, one row per key per `date`
 
@@ -25,18 +29,18 @@ sources:
 | Column | Type | Alias | Description |
 |--------|------|-------|-------------|
 | `date` | DATE | Date | UTC day the row counts. FK to [Daily by Country](./daily-by-country.md) |
+| `event_time` | DATETIME | Event Time | Time of the event (UTC). |
+| `ray_name` | STRING | Ray ID | PK. Cloudflare Ray ID of the request. |
+| `action` | STRING | Action | What Cloudflare did with the request, e.g. block, managed_challenge, js_challenge or log. |
+| `source` | STRING | Source | Which Cloudflare security feature acted, e.g. firewallManaged (WAF managed rules), bic (browser integrity check), securitylevel. |
+| `rule_id` | STRING | Rule ID | ID of the rule that fired; read it together with source. |
+| `description` | STRING | Description | Cloudflare's description of the rule that fired. |
 | `host` | STRING | Host | Host name the request was sent to. |
 | `path` | STRING | Path | Request path without the query string. |
-| `action` | STRING | Action | What Cloudflare did with the request, e.g. block, managed_challenge, js_challenge or log. |
 | `method` | STRING | Method | HTTP method of the request. |
-| `source` | STRING | Source | Which Cloudflare security feature acted, e.g. firewallManaged (WAF managed rules), bic (browser integrity check), securitylevel. |
-| `status` | INTEGER | Status | HTTP status Cloudflare returned. |
-| `country` | STRING | Country | Client country as Cloudflare reports it: a two-letter code; XX when unknown. FK to [Daily by Country](./daily-by-country.md) |
-| `rule_id` | STRING | Rule ID | ID of the rule that fired; read it together with source. |
-| `ray_name` | STRING | Ray ID | PK. Cloudflare Ray ID of the request. |
-| `event_time` | DATETIME | Event Time | Time of the event (UTC). |
 | `user_agent` | STRING | User Agent | User agent string the client sent. |
-| `description` | STRING | Description | Cloudflare's description of the rule that fired. |
+| `country` | STRING | Country | Client country as Cloudflare reports it: a two-letter code; XX when unknown. FK to [Daily by Country](./daily-by-country.md) |
+| `status` | INTEGER | Status | HTTP status Cloudflare returned. |
 | `sample_interval` | FLOAT | Sample Interval | Cloudflare adaptive sampling: 1 = every event is a row; above 1, one row stands for that many events. |
 
 # Example Questions
