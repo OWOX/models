@@ -36,6 +36,7 @@ Generated 2026-11-23T12:03:43Z.
 - [GitHub](./sources/github/index.md) — 3 concept(s)
 - [Google Ads](./sources/google-ads/index.md) — 9 concept(s)
 - [Google Search Console](./sources/google-search-console/index.md) — 8 concept(s)
+- [Klaviyo](./sources/klaviyo/index.md) — 5 concept(s)
 - [LinkedIn Ads](./sources/linkedin-ads/index.md) — 8 concept(s)
 - [LinkedIn Pages](./sources/linkedin-pages/index.md) — 2 concept(s)
 - [Microsoft Ads](./sources/microsoft-ads/index.md) — 3 concept(s)
