@@ -41,6 +41,7 @@ Generated 2026-11-23T12:03:43Z.
 - [Microsoft Ads](./sources/microsoft-ads/index.md) — 3 concept(s)
 - [Open Exchange Rates](./sources/open-exchange-rates/index.md) — 1 concept(s)
 - [Open Holidays](./sources/open-holidays/index.md) — 1 concept(s)
+- [Peec AI](./sources/peec-ai/index.md) — 6 concept(s)
 - [QuickBooks](./sources/quickbooks/index.md) — 26 concept(s)
 - [Reddit Ads](./sources/reddit-ads/index.md) — 18 concept(s)
 - [Shopify](./sources/shopify/index.md) — 25 concept(s)
