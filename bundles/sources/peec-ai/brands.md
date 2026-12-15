@@ -6,7 +6,7 @@ tags: ["owox", "connector", "peec-ai"]
 type: "OWOX Data Mart"
 sources:
   - id: "owox-connector"
-    resource: "https://github.com/OWOX/owox-community-connectors/blob/c3dfd9e361020a0bf4921cf5ff82cc3d7ca8764d/connectors/peec-ai/manifest.json"
+    resource: "https://github.com/OWOX/owox-community-connectors/blob/84cedebca021012c4963dfc198c5b374b6342998/connectors/peec-ai/manifest.json"
     title: "OWOX community connector Peec AI — Brands node (`brands`)"
     last_modified: 2026-12-14
   - id: "vendor-reference"
@@ -18,7 +18,7 @@ sources:
 
 - **Endpoint:** Peec AI · `brands`
 - **Default destination table:** `peec_brands`
-- **Connector version:** 1.0.1 — [`connectors/peec-ai/manifest.json`](https://github.com/OWOX/owox-community-connectors/blob/c3dfd9e361020a0bf4921cf5ff82cc3d7ca8764d/connectors/peec-ai/manifest.json) at commit [`c3dfd9e36`](https://github.com/OWOX/owox-community-connectors/commit/c3dfd9e361020a0bf4921cf5ff82cc3d7ca8764d), last changed 2026-12-14
+- **Connector version:** 1.0.1 — [`connectors/peec-ai/manifest.json`](https://github.com/OWOX/owox-community-connectors/blob/84cedebca021012c4963dfc198c5b374b6342998/connectors/peec-ai/manifest.json) at commit [`84cedebca`](https://github.com/OWOX/owox-community-connectors/commit/84cedebca021012c4963dfc198c5b374b6342998), last changed 2026-12-14
 - **Unique keys:** `id`
 - **Time series:** no, one current row per key
 

@@ -16,12 +16,12 @@ description: |
   The connector is published in OWOX/owox-community-connectors. Install it from there, or take it as the base for your own connector:
   https://github.com/OWOX/owox-community-connectors/tree/main/connectors/peec-ai
 
-  Definitions below follow its version 1.0.1 at commit c3dfd9e36.
+  Definitions below follow its version 1.0.1 at commit 84cedebca.
 tags: ["owox", "index", "connector", "peec-ai"]
 type: "index"
 sources:
   - id: "owox-connector"
-    resource: "https://github.com/OWOX/owox-community-connectors/tree/c3dfd9e361020a0bf4921cf5ff82cc3d7ca8764d/connectors/peec-ai"
+    resource: "https://github.com/OWOX/owox-community-connectors/tree/84cedebca021012c4963dfc198c5b374b6342998/connectors/peec-ai"
     title: "OWOX community connectors — Peec AI connector"
     last_modified: 2026-12-14
 ---
