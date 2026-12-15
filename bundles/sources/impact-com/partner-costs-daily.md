@@ -7,7 +7,7 @@ tags: ["owox", "connector", "impact-com"]
 type: "OWOX Data Mart"
 sources:
   - id: "owox-connector"
-    resource: "https://github.com/OWOX/owox-community-connectors/blob/8643df14ef1d480ee660652e4d87fcbe170b8c8f/connectors/impact-com/manifest.json"
+    resource: "https://github.com/OWOX/owox-community-connectors/blob/0d727e1dda200d7bc271b26b5a3b2620556110e2/connectors/impact-com/manifest.json"
     title: "OWOX community connector Impact.com — Partner Costs Daily node (`partner_costs_daily`)"
     last_modified: 2026-12-14
   - id: "vendor-reference"
@@ -19,7 +19,7 @@ sources:
 
 - **Endpoint:** Impact.com · `partner_costs_daily`
 - **Default destination table:** `impact_partner_costs_daily`
-- **Connector version:** 1.0.1 — [`connectors/impact-com/manifest.json`](https://github.com/OWOX/owox-community-connectors/blob/8643df14ef1d480ee660652e4d87fcbe170b8c8f/connectors/impact-com/manifest.json) at commit [`8643df14e`](https://github.com/OWOX/owox-community-connectors/commit/8643df14ef1d480ee660652e4d87fcbe170b8c8f), last changed 2026-12-14
+- **Connector version:** 1.0.1 — [`connectors/impact-com/manifest.json`](https://github.com/OWOX/owox-community-connectors/blob/0d727e1dda200d7bc271b26b5a3b2620556110e2/connectors/impact-com/manifest.json) at commit [`0d727e1dd`](https://github.com/OWOX/owox-community-connectors/commit/0d727e1dda200d7bc271b26b5a3b2620556110e2), last changed 2026-12-14
 - **Unique keys:** `date`, `media`
 - **Time series:** yes, one row per key per `date`; each run reloads the last ReimportLookbackWindow days
 

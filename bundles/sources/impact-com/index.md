@@ -14,12 +14,12 @@ description: |
   The connector is published in OWOX/owox-community-connectors. Install it from there, or take it as the base for your own connector:
   https://github.com/OWOX/owox-community-connectors/tree/main/connectors/impact-com
 
-  Definitions below follow its version 1.0.1 at commit 8643df14e.
+  Definitions below follow its version 1.0.1 at commit 0d727e1dd.
 tags: ["owox", "index", "connector", "impact-com"]
 type: "index"
 sources:
   - id: "owox-connector"
-    resource: "https://github.com/OWOX/owox-community-connectors/tree/8643df14ef1d480ee660652e4d87fcbe170b8c8f/connectors/impact-com"
+    resource: "https://github.com/OWOX/owox-community-connectors/tree/0d727e1dda200d7bc271b26b5a3b2620556110e2/connectors/impact-com"
     title: "OWOX community connectors — Impact.com connector"
     last_modified: 2026-12-14
 ---
