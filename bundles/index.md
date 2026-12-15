@@ -39,6 +39,7 @@ Generated 2026-11-23T12:03:43Z.
 - [Google Ads](./sources/google-ads/index.md) — 9 concept(s)
 - [Google Analytics 4](./sources/google-analytics-4/index.md) — 2 concept(s)
 - [Google Search Console](./sources/google-search-console/index.md) — 8 concept(s)
+- [Impact.com](./sources/impact-com/index.md) — 2 concept(s)
 - [Klaviyo](./sources/klaviyo/index.md) — 5 concept(s)
 - [LinkedIn Ads](./sources/linkedin-ads/index.md) — 8 concept(s)
 - [LinkedIn Pages](./sources/linkedin-pages/index.md) — 2 concept(s)
