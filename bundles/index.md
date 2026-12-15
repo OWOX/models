@@ -28,15 +28,19 @@ Generated 2026-11-23T12:03:43Z.
 
 ## Data sources
 
+- [Ahrefs Site Explorer](./sources/ahrefs-site-explorer/index.md) — 3 concept(s)
 - [Bank of Canada](./sources/bank-of-canada/index.md) — 1 concept(s)
 - [Bing Webmaster Tools](./sources/bing-webmaster-tools/index.md) — 4 concept(s)
+- [ChatGPT Ads](./sources/chatgpt-ads/index.md) — 1 concept(s)
 - [Cloudflare Analytics](./sources/cloudflare-analytics/index.md) — 12 concept(s)
 - [Criteo Ads](./sources/criteo-ads/index.md) — 4 concept(s)
 - [Facebook Ads](./sources/facebook-ads/index.md) — 15 concept(s)
 - [GitHub](./sources/github/index.md) — 3 concept(s)
 - [Google Ads](./sources/google-ads/index.md) — 9 concept(s)
+- [Google Analytics 4](./sources/google-analytics-4/index.md) — 2 concept(s)
 - [Google Search Console](./sources/google-search-console/index.md) — 8 concept(s)
 - [Impact.com](./sources/impact-com/index.md) — 2 concept(s)
+- [Klaviyo](./sources/klaviyo/index.md) — 5 concept(s)
 - [LinkedIn Ads](./sources/linkedin-ads/index.md) — 8 concept(s)
 - [LinkedIn Pages](./sources/linkedin-pages/index.md) — 2 concept(s)
 - [Microsoft Ads](./sources/microsoft-ads/index.md) — 3 concept(s)
