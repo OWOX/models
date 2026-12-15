@@ -16,12 +16,12 @@ description: |
   The connector is published in OWOX/owox-community-connectors. Install it from there, or take it as the base for your own connector:
   https://github.com/OWOX/owox-community-connectors/tree/main/connectors/klaviyo
 
-  Definitions below follow its version 1.0.1 at commit 9b5f7487b.
+  Definitions below follow its version 1.0.1 at commit ec8e59fb0.
 tags: ["owox", "index", "connector", "klaviyo"]
 type: "index"
 sources:
   - id: "owox-connector"
-    resource: "https://github.com/OWOX/owox-community-connectors/tree/9b5f7487bfb61684f41b34e0aa9de642763d0e0c/connectors/klaviyo"
+    resource: "https://github.com/OWOX/owox-community-connectors/tree/ec8e59fb029bb6c1f4020bc45d502dfe7b3e1a88/connectors/klaviyo"
     title: "OWOX community connectors — Klaviyo connector"
     last_modified: 2026-12-14
 ---
