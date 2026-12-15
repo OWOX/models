@@ -35,6 +35,7 @@ Generated 2026-11-23T12:03:43Z.
 - [Facebook Ads](./sources/facebook-ads/index.md) — 15 concept(s)
 - [GitHub](./sources/github/index.md) — 3 concept(s)
 - [Google Ads](./sources/google-ads/index.md) — 9 concept(s)
+- [Google Analytics 4](./sources/google-analytics-4/index.md) — 2 concept(s)
 - [Google Search Console](./sources/google-search-console/index.md) — 8 concept(s)
 - [LinkedIn Ads](./sources/linkedin-ads/index.md) — 8 concept(s)
 - [LinkedIn Pages](./sources/linkedin-pages/index.md) — 2 concept(s)
