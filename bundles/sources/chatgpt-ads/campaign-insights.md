@@ -7,7 +7,7 @@ tags: ["owox", "connector", "chatgpt-ads"]
 type: "OWOX Data Mart"
 sources:
   - id: "owox-connector"
-    resource: "https://github.com/OWOX/owox-community-connectors/blob/6ca7ece57e96eb8a941ec7c7ca194f38769a3740/connectors/chatgpt-ads/manifest.json"
+    resource: "https://github.com/OWOX/owox-community-connectors/blob/c55a56638d0b6f0f4d6f58d1f4d0603124b539c9/connectors/chatgpt-ads/manifest.json"
     title: "OWOX community connector ChatGPT Ads — Campaign Insights node (`campaign_insights`)"
     last_modified: 2026-12-14
   - id: "vendor-reference"
@@ -19,7 +19,7 @@ sources:
 
 - **Endpoint:** ChatGPT Ads · `campaign_insights`
 - **Default destination table:** `chatgpt_ads_campaign_insights`
-- **Connector version:** 1.0.1 — [`connectors/chatgpt-ads/manifest.json`](https://github.com/OWOX/owox-community-connectors/blob/6ca7ece57e96eb8a941ec7c7ca194f38769a3740/connectors/chatgpt-ads/manifest.json) at commit [`6ca7ece57`](https://github.com/OWOX/owox-community-connectors/commit/6ca7ece57e96eb8a941ec7c7ca194f38769a3740), last changed 2026-12-14
+- **Connector version:** 1.0.1 — [`connectors/chatgpt-ads/manifest.json`](https://github.com/OWOX/owox-community-connectors/blob/c55a56638d0b6f0f4d6f58d1f4d0603124b539c9/connectors/chatgpt-ads/manifest.json) at commit [`c55a56638`](https://github.com/OWOX/owox-community-connectors/commit/c55a56638d0b6f0f4d6f58d1f4d0603124b539c9), last changed 2026-12-14
 - **Unique keys:** `date`, `campaign_id`
 - **Time series:** yes, one row per key per `date`, loaded by date range
 

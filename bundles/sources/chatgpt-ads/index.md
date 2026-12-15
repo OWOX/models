@@ -12,12 +12,12 @@ description: |
   The connector is published in OWOX/owox-community-connectors. Install it from there, or take it as the base for your own connector:
   https://github.com/OWOX/owox-community-connectors/tree/main/connectors/chatgpt-ads
 
-  Definitions below follow its version 1.0.1 at commit 6ca7ece57.
+  Definitions below follow its version 1.0.1 at commit c55a56638.
 tags: ["owox", "index", "connector", "chatgpt-ads"]
 type: "index"
 sources:
   - id: "owox-connector"
-    resource: "https://github.com/OWOX/owox-community-connectors/tree/6ca7ece57e96eb8a941ec7c7ca194f38769a3740/connectors/chatgpt-ads"
+    resource: "https://github.com/OWOX/owox-community-connectors/tree/c55a56638d0b6f0f4d6f58d1f4d0603124b539c9/connectors/chatgpt-ads"
     title: "OWOX community connectors — ChatGPT Ads connector"
     last_modified: 2026-12-14
 ---
