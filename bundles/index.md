@@ -31,6 +31,7 @@ Generated 2026-11-23T12:03:43Z.
 - [Ahrefs Site Explorer](./sources/ahrefs-site-explorer/index.md) — 3 concept(s)
 - [Bank of Canada](./sources/bank-of-canada/index.md) — 1 concept(s)
 - [Bing Webmaster Tools](./sources/bing-webmaster-tools/index.md) — 4 concept(s)
+- [ChatGPT Ads](./sources/chatgpt-ads/index.md) — 1 concept(s)
 - [Cloudflare Analytics](./sources/cloudflare-analytics/index.md) — 12 concept(s)
 - [Criteo Ads](./sources/criteo-ads/index.md) — 4 concept(s)
 - [Facebook Ads](./sources/facebook-ads/index.md) — 15 concept(s)
