@@ -11,6 +11,7 @@ timestamp: 2026-11-23T12:03:43Z
 Generated 2026-11-23T12:03:43Z.
 
 - [E-Commerce](./e-commerce/index.md) — 12 concept(s)
+- [E-Commerce Extended](./e-commerce-extended/index.md) — 20 concept(s)
 - [E-commerce Subscription Store](./ecommerce-subscription-store/index.md) — 15 concept(s)
 - [Finance](./finance/index.md) — 8 concept(s)
 - [GA 360 Standard Data Model](./ga360-standard/index.md) — 10 concept(s)
