@@ -22,4 +22,4 @@ timestamp: 2026-10-26T16:15:05.000Z
 
 ## Joins
 
-- [Calendar](./calendar.md) — `date = date_text` [1:1] — The day this plan row is for; set it against the actuals that land on the same day.
+- [Calendar](./calendar.md) — `date = date_text` [1:1] — The day this plan row is for; Date (Text) is unique in Calendar, one row per day.

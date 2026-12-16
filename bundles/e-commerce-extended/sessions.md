@@ -79,7 +79,7 @@ CASE WHEN medium = 'cpc' THEN 'Paid' WHEN medium = 'organic' THEN 'Organic' WHEN
 ## Joins
 
 - [Countries](./countries.md) — `country_id = country_id` [N:1] — The market the session came from.
-- [Orders](./orders.md) as `orders_e_commerce` — `session_id = session_id` [1:1] — The order this session produced, where it converted.
+- [Orders](./orders.md) as `orders_e_commerce` — `session_id = session_id` [1:N] — Orders placed in this session, where it converted.
   - [Order Customer](./customers.md) — The customer who placed the order in this session.
     - [Customer Country](./countries.md) — The customer's home market, which can differ from where the session came from.
     - [Customer Acquisition Source](./traffic-sources.md) — The channel that originally acquired the customer.

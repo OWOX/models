@@ -35,7 +35,7 @@ timestamp: 2026-11-06T12:00:00.000Z
 - [Payments](./payments.md) — `date = payment_date` [1:N] — Payments captured that day.
 - [Refunds](./refunds.md) — `date = refund_date` [1:N] — Refunds sent that day.
 - [Operating Costs](./operating-costs.md) — `date = date` [1:N] — Operating costs booked that day.
-- [[Plan] Marketing](./plan-marketing.md) — `date_text = date` [1:1] — The marketing plan for that day.
-- [[Plan] Advertising](./plan-advertising.md) — `date_text = date` [1:1] — The advertising plan for that day.
-- [[Plan] Product](./plan-product.md) — `date_text = date` [1:1] — The product plan for that day.
-- [[Plan] Sales](./plan-sales.md) — `date_text = date` [1:1] — The sales plan for that day.
+- [[Plan] Marketing](./plan-marketing.md) — `date_text = date` [1:1] — The marketing plan for that day; Date (Text) is unique, one row per day.
+- [[Plan] Advertising](./plan-advertising.md) — `date_text = date` [1:1] — The advertising plan for that day; Date (Text) is unique, one row per day.
+- [[Plan] Product](./plan-product.md) — `date_text = date` [1:1] — The product plan for that day; Date (Text) is unique, one row per day.
+- [[Plan] Sales](./plan-sales.md) — `date_text = date` [1:1] — The sales plan for that day; Date (Text) is unique, one row per day.

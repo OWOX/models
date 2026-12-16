@@ -17,7 +17,7 @@ timestamp: 2026-10-16T16:34:27.000Z
 | `customer_id` | INTEGER | Customer ID | PK. Unique identifier for an individual registered customer |
 | `customer_segment` | STRING | Customer Segment | The classification of the customer based on their purchase history or value |
 | `registration_date` | DATE | Registration Date | The specific date when the customer account was created in the system |
-| `acquisition_traffic_source_id` | INTEGER |  | Traffic source that first brought the customer in. FK to Traffic Sources — the acquisition channel a customer is attributed to. FK to [Traffic Sources](./traffic-sources.md) |
+| `acquisition_traffic_source_id` | INTEGER | Acquisition Traffic Source ID | Traffic source that first brought the customer in: the acquisition channel the customer is attributed to. FK to [Traffic Sources](./traffic-sources.md) |
 | `country_id` | INTEGER | Country ID | The primary geographical location assigned to the customer FK to [Countries](./countries.md) |
 
 # Example Questions

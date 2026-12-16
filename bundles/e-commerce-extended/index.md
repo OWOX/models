@@ -30,7 +30,6 @@ description: |
   - [Sessions](./sessions.md) — every visit, with the channel that brought it and whether it ended in an order.
   - [Purchases](./purchases.md) — every order line: booked and settled revenue, cost of goods and profit.
   - [Unified Ad Spend](./unified-ad-spend.md) — spend, clicks and the platforms' own conversion claims from all seven ad platforms.
-  - Ad Performance — spend set against the orders and revenue the store recorded, campaign by campaign.
 tags: ["owox", "index"]
 type: "index"
 timestamp: 2026-10-20T20:04:21Z
