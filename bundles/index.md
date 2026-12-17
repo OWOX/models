@@ -55,4 +55,5 @@ Generated 2026-11-23T12:03:43Z.
 - [Stripe](./sources/stripe/index.md) — 14 concept(s)
 - [TikTok Ads](./sources/tiktok-ads/index.md) — 7 concept(s)
 - [X Ads](./sources/x-ads/index.md) — 10 concept(s)
+- [YouTube](./sources/youtube/index.md) — 14 concept(s)
 
