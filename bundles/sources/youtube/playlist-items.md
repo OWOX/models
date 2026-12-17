@@ -43,4 +43,4 @@ sources:
 ## Joins
 
 - [Playlists](./playlists.md) — `playlist_id = playlist_id` [N:1] — The playlist the placement belongs to.
-- [Videos](./videos.md) — `video_id = video_id` [N:1] — The video placed; a video can sit in several playlists.
+- [Videos](./videos.md) — `video_id = video_id` [N:1] — The video placed; a video can sit in several playlists, and another channel's video has no row in Videos.

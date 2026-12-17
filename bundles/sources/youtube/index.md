@@ -3,8 +3,8 @@ title: "YouTube"
 description: |
   What the two OWOX community YouTube connectors load from one channel, and how the tables fit together:
   YouTube Channel (Data API v3, 4 nodes) and YouTube Channel Analytics (Analytics API v2, 10 nodes), on one Google credential.
-  Every table carries `channel_id`, the channel as YouTube names it (UC…), so several channels share one dataset, and joins to
-  [Channel](./channel.md) on it.
+  Every table but Playlist items carries `channel_id`, the channel as YouTube names it (UC…), so several channels share one warehouse, and joins to
+  [Channel](./channel.md) on it; Playlist items reach the channel through [Playlists](./playlists.md).
   
   Two kinds of table. The catalogue from the Data API, snapshots rewritten on every run: [Channel](./channel.md) with its lifetime
   counters, [Videos](./videos.md) with titles, tags, durations and lifetime views, [Playlists](./playlists.md) and
