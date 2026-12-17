@@ -6,8 +6,9 @@ tags: ["owox", "connector", "youtube"]
 type: "OWOX Data Mart"
 sources:
   - id: "owox-connector"
-    resource: "https://developers.google.com/youtube/analytics/reference/reports/query"
-    title: "OWOX Data Marts — YouTube custom connectors (YouTube on the Data API v3, 5 nodes; YouTube Analytics on the Analytics API v2, 7 nodes)"
+    resource: "https://github.com/OWOX/owox-community-connectors/blob/main/connectors/youtube-channel-analytics/manifest.json"
+    title: "OWOX community connector YouTube Channel Analytics — Geography daily node (`geography_daily`)"
+    last_modified: 2026-12-17
   - id: "vendor-reference"
     resource: "https://developers.google.com/youtube/analytics/channel_reports#user-geography"
     title: "YouTube API reference — Geography daily"
@@ -15,8 +16,9 @@ sources:
 
 ## Connector endpoint
 
-- **Endpoint:** YouTube · `geography_daily`
+- **Endpoint:** YouTube Channel Analytics · `geography_daily`
 - **Default destination table:** `youtube_geography_daily`
+- **Connector version:** 1.1.0 — [`connectors/youtube-channel-analytics/manifest.json`](https://github.com/OWOX/owox-community-connectors/blob/main/connectors/youtube-channel-analytics/manifest.json)
 - **Unique keys:** `channel_id`, `day`, `country`
 - **Loads:** by date window (`incremental: day-by-day`, 3-day lag)
 
@@ -25,17 +27,17 @@ sources:
 | Column | Type | Alias | Description |
 |--------|------|-------|-------------|
 | `channel_id` | STRING | Channel ID | PK. FK to [Channel](./channel.md). The channel, stamped from the Channel ID parameter. Part of the key. |
-| `day` | DATE | Day | PK. The day, stamped from the request window. Part of the key. |
-| `country` | STRING | Country | PK. Viewer country, ISO 3166-1 alpha-2; ZZ when unknown. Part of the key. |
-| `views` | INTEGER | Views | Views on that day (YouTube's counted views, not impressions). |
-| `estimated_minutes_watched` | INTEGER | Estimated Minutes Watched | Watch time in minutes. The metric YouTube ranks by; views × average duration. |
+| `day` | DATE | Day | PK. The day, stamped from the request window (Pacific Time). Part of the key. |
+| `country` | STRING | Country | PK. Viewer country, ISO 3166-1 alpha-2, as YouTube reports it; ZZ when unknown. Part of the key. |
+| `views` | INTEGER | Views | Views from that country that day. |
+| `estimated_minutes_watched` | INTEGER | Estimated Minutes Watched | Watch time from that country that day, minutes. |
 | `average_view_duration` | INTEGER | Average View Duration | Average seconds a view lasted. |
-| `average_view_percentage` | FLOAT | Average View Percentage | Average share of the video watched, in percent: the retention proxy. |
-| `likes` | INTEGER | Likes | Likes added that day. |
+| `average_view_percentage` | FLOAT | Average View Percentage | Average share of the video watched, in percent. |
+| `likes` | INTEGER | Likes | Net likes that day: likes added minus likes removed, so a day can be negative. |
 | `dislikes` | INTEGER | Dislikes | Dislikes added that day (visible to the owner only). |
 | `comments` | INTEGER | Comments | Comments posted that day. |
 | `shares` | INTEGER | Shares | Shares through the Share button that day. |
-| `subscribers_gained` | INTEGER | Subscribers Gained | Subscribers gained from this content that day. |
+| `subscribers_gained` | INTEGER | Subscribers Gained | Subscribers gained that day. |
 | `subscribers_lost` | INTEGER | Subscribers Lost | Subscribers lost that day. |
 
 # Example Questions

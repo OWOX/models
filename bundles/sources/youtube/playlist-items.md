@@ -6,8 +6,9 @@ tags: ["owox", "connector", "youtube"]
 type: "OWOX Data Mart"
 sources:
   - id: "owox-connector"
-    resource: "https://developers.google.com/youtube/analytics/reference/reports/query"
-    title: "OWOX Data Marts — YouTube custom connectors (YouTube on the Data API v3, 5 nodes; YouTube Analytics on the Analytics API v2, 7 nodes)"
+    resource: "https://github.com/OWOX/owox-community-connectors/blob/main/connectors/youtube-channel-data/manifest.json"
+    title: "OWOX community connector YouTube Channel — Playlist items node (`playlist_items`)"
+    last_modified: 2026-12-17
   - id: "vendor-reference"
     resource: "https://developers.google.com/youtube/v3/docs/playlistItems/list"
     title: "YouTube API reference — Playlist items"
@@ -15,23 +16,25 @@ sources:
 
 ## Connector endpoint
 
-- **Endpoint:** YouTube · `playlist_items`
+- **Endpoint:** YouTube Channel · `playlist_items`
 - **Default destination table:** `youtube_playlist_items`
+- **Connector version:** 1.1.0 — [`connectors/youtube-channel-data/manifest.json`](https://github.com/OWOX/owox-community-connectors/blob/main/connectors/youtube-channel-data/manifest.json)
 - **Unique keys:** `playlist_item_id`
+- **Loads:** in full on every run (snapshot)
 
 # Schema
 
 | Column | Type | Alias | Description |
 |--------|------|-------|-------------|
-| `playlist_item_id` | STRING | Playlist Item ID | PK. Placement id. Primary key. |
+| `playlist_item_id` | STRING | Playlist Item ID | PK. The placement of one video in one playlist. Primary key. |
 | `playlist_id` | STRING | Playlist ID | FK to [Playlists](./playlists.md). The playlist. Joins youtube_playlists. |
-| `video_id` | STRING | Video ID | FK to [Videos](./videos.md). The video. Joins youtube_videos and video_daily. |
-| `position` | INTEGER | Position | Zero-based position in the playlist. |
+| `video_id` | STRING | Video ID | FK to [Videos](./videos.md). The video. Joins youtube_videos and the analytics tables. |
+| `position` | INTEGER | Position | Zero-based position of the video in the playlist. |
 | `added_at` | TIMESTAMP | Added At | When the video was added to the playlist (UTC). |
-| `video_published_at` | TIMESTAMP | Video Published At | When the video itself was published (UTC). |
+| `video_published_at` | TIMESTAMP | Video Published At | When the video itself was published (UTC); empty when the video is private or deleted. |
 | `title` | STRING | Title | Video title as of the run. |
-| `video_owner_channel_id` | STRING | Video Owner Channel ID | Owner of the video; differs from channel_id when a playlist holds other channels' videos. |
-| `privacy_status` | STRING | Privacy Status | Privacy of the placement. |
+| `video_owner_channel_id` | STRING | Video Owner Channel ID | The channel that uploaded the video; differs from the playlist's channel when a playlist holds other channels' videos. |
+| `privacy_status` | STRING | Privacy Status | Privacy of the playlist item: public, unlisted or private. |
 
 # Example Questions
 

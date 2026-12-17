@@ -6,8 +6,9 @@ tags: ["owox", "connector", "youtube"]
 type: "OWOX Data Mart"
 sources:
   - id: "owox-connector"
-    resource: "https://developers.google.com/youtube/analytics/reference/reports/query"
-    title: "OWOX Data Marts — YouTube custom connectors (YouTube on the Data API v3, 5 nodes; YouTube Analytics on the Analytics API v2, 7 nodes)"
+    resource: "https://github.com/OWOX/owox-community-connectors/blob/main/connectors/youtube-channel-analytics/manifest.json"
+    title: "OWOX community connector YouTube Channel Analytics — Traffic sources daily node (`traffic_sources_daily`)"
+    last_modified: 2026-12-17
   - id: "vendor-reference"
     resource: "https://developers.google.com/youtube/analytics/channel_reports#traffic-source"
     title: "YouTube API reference — Traffic sources daily"
@@ -15,8 +16,9 @@ sources:
 
 ## Connector endpoint
 
-- **Endpoint:** YouTube · `traffic_sources_daily`
+- **Endpoint:** YouTube Channel Analytics · `traffic_sources_daily`
 - **Default destination table:** `youtube_traffic_sources_daily`
+- **Connector version:** 1.1.0 — [`connectors/youtube-channel-analytics/manifest.json`](https://github.com/OWOX/owox-community-connectors/blob/main/connectors/youtube-channel-analytics/manifest.json)
 - **Unique keys:** `channel_id`, `day`, `traffic_source_type`
 - **Loads:** by date window (`incremental: range`, 3-day lag)
 
@@ -25,8 +27,8 @@ sources:
 | Column | Type | Alias | Description |
 |--------|------|-------|-------------|
 | `channel_id` | STRING | Channel ID | PK. FK to [Channel](./channel.md). The channel, stamped from the Channel ID parameter. Part of the key. |
-| `day` | DATE | Day | PK. Day. Part of the key. |
-| `traffic_source_type` | STRING | Traffic Source Type | PK. YouTube's traffic source type: YT_SEARCH, RELATED_VIDEO, SUBSCRIBER (browse: home and subscriptions), EXT_URL, PLAYLIST, YT_CHANNEL, NOTIFICATION, SHORTS, ADVERTISING, NO_LINK_OTHER, END_SCREEN, ANNOTATION, YT_OTHER_PAGE, PROMOTED, CAMPAIGN_CARD, PLAYLIST_PAGE, HASHTAGS, SOUND_PAGE, LIVE_REDIRECT, VIDEO_REMIXES, PRODUCT_PAGE. Part of the key. |
+| `day` | DATE | Day | PK. Day in Pacific Time. Part of the key. |
+| `traffic_source_type` | STRING | Traffic Source Type | PK. YouTube's traffic source type: YT_SEARCH, RELATED_VIDEO, SUBSCRIBER (browse), EXT_URL (Google Search video results, embeds and links on other sites), PLAYLIST, YT_CHANNEL, NOTIFICATION, SHORTS, ADVERTISING, NO_LINK_OTHER (direct or unknown), END_SCREEN, YT_OTHER_PAGE, PLAYLIST_PAGE, HASHTAGS and others. Part of the key. |
 | `views` | INTEGER | Views | Views from that source that day. |
 | `estimated_minutes_watched` | INTEGER | Estimated Minutes Watched | Watch time from that source that day, minutes. |
 
